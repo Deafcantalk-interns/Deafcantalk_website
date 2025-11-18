@@ -4,6 +4,9 @@ import Footer from '../components/Footer';
 import mastercardLogo from '../assets/mastercard-foundation-vector-logo.png';
 import unicefLogo from '../assets/UNICEF-logo.jpg';
 import mestLogo from '../assets/MEST Logo 1.jpg';
+import heroVideo from '../assets/herovideo.mp4';
+import noteTakingVideo from '../assets/notetaking.mp4';
+import V2 from '../assets/V2.mp4';
 
 const Home = () => {
     const observerRef = useRef(null);
@@ -216,10 +219,12 @@ const Home = () => {
                                     transform: 'translateZ(10px)'
                                 }}
                             >
-                                {/* Placeholder - Replace with your mobile app image */}
-                                <img
-                                    src="/assets/deafcann.jpeg"
-                                    alt="Mobile App"
+                                <video
+                                    src={heroVideo}
+                                    autoPlay
+                                    loop
+                                    muted
+                                    playsInline
                                     className="w-full h-full object-cover"
                                 />
                             </div>
@@ -439,21 +444,15 @@ const Home = () => {
                             </ul>
                         </div>
                         <div className="flex-1">
-                            <div className="bg-gradient-to-br from-teal-50 to-blue-50 rounded-3xl p-8 shadow-2xl hover-lift">
-                                <div className="bg-white rounded-2xl p-6 shadow-lg">
-                                    <div className="flex items-center gap-3 mb-4">
-                                        <div className="w-3 h-3 rounded-full bg-red-400"></div>
-                                        <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
-                                        <div className="w-3 h-3 rounded-full bg-green-400"></div>
-                                    </div>
-                                    <div className="space-y-3">
-                                        <div className="h-4 bg-gray-200 rounded w-3/4"></div>
-                                        <div className="h-4 bg-gray-200 rounded w-full"></div>
-                                        <div className="h-4 bg-gray-200 rounded w-5/6"></div>
-                                        <div className="h-6 rounded w-full mt-4" style={{ backgroundColor: '#0D5364' }}></div>
-                                    </div>
-                                </div>
-                            </div>
+                            <video
+                                src={noteTakingVideo}
+                                autoPlay
+                                loop
+                                muted
+                                playsInline
+                                className="w-full max-h-[70vh] object-contain mx-auto"
+                                style={{ maxHeight: '70vh' }}
+                            />
                         </div>
                     </div>
 
@@ -482,76 +481,15 @@ const Home = () => {
                             </ul>
                         </div>
                         <div className="flex-1">
-                            <div className="bg-gradient-to-br from-blue-50 to-cyan-50 rounded-3xl p-8 shadow-2xl hover-lift">
-                                <div className="grid grid-cols-2 gap-4">
-                                    <div className="bg-white rounded-xl p-4 shadow-md">
-                                        <div className="w-full h-24 rounded-lg mb-3" style={{ backgroundColor: '#0D5364' }}></div>
-                                        <div className="h-3 bg-gray-200 rounded w-full mb-2"></div>
-                                        <div className="h-3 bg-gray-200 rounded w-3/4"></div>
-                                    </div>
-                                    <div className="bg-white rounded-xl p-4 shadow-md">
-                                        <div className="w-full h-24 bg-teal-200 rounded-lg mb-3"></div>
-                                        <div className="h-3 bg-gray-200 rounded w-full mb-2"></div>
-                                        <div className="h-3 bg-gray-200 rounded w-3/4"></div>
-                                    </div>
-                                    <div className="bg-white rounded-xl p-4 shadow-md">
-                                        <div className="w-full h-24 bg-blue-200 rounded-lg mb-3"></div>
-                                        <div className="h-3 bg-gray-200 rounded w-full mb-2"></div>
-                                        <div className="h-3 bg-gray-200 rounded w-3/4"></div>
-                                    </div>
-                                    <div className="bg-white rounded-xl p-4 shadow-md">
-                                        <div className="w-full h-24 bg-green-200 rounded-lg mb-3"></div>
-                                        <div className="h-3 bg-gray-200 rounded w-full mb-2"></div>
-                                        <div className="h-3 bg-gray-200 rounded w-3/4"></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    {/* Feature 3 - AI Speech to Text */}
-                    <div className="flex flex-col lg:flex-row items-center gap-12 mb-32 scroll-reveal">
-                        <div className="flex-1 space-y-6">
-                            <h2 className="text-5xl font-bold text-black leading-tight">
-                                Break down communication barriers instantly
-                            </h2>
-                            <p className="text-xl text-gray-600 leading-relaxed">
-                                Transform spoken words into clear, readable text in real-time. Our advanced AI speech recognition ensures you stay connected in every conversation, meeting, or classroom.
-                            </p>
-                            <ul className="space-y-4 text-lg text-gray-700">
-                                <li className="flex items-start gap-3">
-                                    <span className="text-2xl" style={{ color: '#0D5364' }}>✓</span>
-                                    <span>Instant speech-to-text with multiple language support</span>
-                                </li>
-                                <li className="flex items-start gap-3">
-                                    <span className="text-2xl" style={{ color: '#0D5364' }}>✓</span>
-                                    <span>Works in noisy environments with noise cancellation</span>
-                                </li>
-                                <li className="flex items-start gap-3">
-                                    <span className="text-2xl" style={{ color: '#0D5364' }}>✓</span>
-                                    <span>Save and review conversations anytime</span>
-                                </li>
-                            </ul>
-                        </div>
-                        <div className="flex-1">
-                            <div className="bg-gradient-to-br from-green-50 to-teal-50 rounded-3xl p-8 shadow-2xl hover-lift">
-                                <div className="bg-white rounded-2xl p-6 shadow-lg space-y-4">
-                                    <div className="flex items-center gap-4">
-                                        <div className="w-12 h-12 rounded-full flex items-center justify-center" style={{ backgroundColor: '#0D5364' }}>
-                                            <div className="w-6 h-6 rounded-full bg-white animate-pulse"></div>
-                                        </div>
-                                        <div className="flex-1">
-                                            <div className="h-3 bg-gray-200 rounded w-3/4 mb-2"></div>
-                                            <div className="h-3 bg-gray-200 rounded w-1/2"></div>
-                                        </div>
-                                    </div>
-                                    <div className="bg-gray-100 rounded-xl p-4 space-y-2">
-                                        <div className="h-3 bg-gray-300 rounded w-full"></div>
-                                        <div className="h-3 bg-gray-300 rounded w-5/6"></div>
-                                        <div className="h-3 bg-gray-300 rounded w-4/6"></div>
-                                    </div>
-                                </div>
-                            </div>
+                            <video
+                                src={V2}
+                                autoPlay
+                                loop
+                                muted
+                                playsInline
+                                className="w-full max-h-[70vh] object-contain mx-auto"
+                                style={{ maxHeight: '70vh' }}
+                            />
                         </div>
                     </div>
 
