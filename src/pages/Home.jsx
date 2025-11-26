@@ -6,7 +6,7 @@ import unicefLogo from '../assets/UNICEF-logo.jpg';
 import mestLogo from '../assets/MEST Logo 1.jpg';
 import heroVideo from '../assets/herovideo.mp4';
 import noteTakingVideo from '../assets/notetaking.mp4';
-import V2 from '../assets/V2.mp4';
+import V2 from '../assets/learnNew.mp4';
 
 const Home = () => {
     const observerRef = useRef(null);
@@ -130,7 +130,7 @@ const Home = () => {
                 {/* Buttons */}
                 <div className="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4 mt-4 w-full max-w-md sm:max-w-none px-4">
                     <button
-                        onClick={() => alert('Getting Started...')}
+                        onClick={() => window.open('https://play.google.com/store/apps/details?id=com.deafcantalk.hub', '_blank')}
                         className="text-white px-6 py-3 rounded-lg font-semibold transition btn-animated hover-lift delay-700 animate-fade-in-up text-sm sm:text-base w-full sm:w-auto"
                         style={{ backgroundColor: '#0D5364' }}
                         onMouseEnter={(e) => e.target.style.backgroundColor = '#093d4a'}
@@ -139,7 +139,7 @@ const Home = () => {
                         DOWNLOAD
                     </button>
                     <button
-                        onClick={() => alert('Finding your plan...')}
+                        onClick={() => window.open('https://play.google.com/store/apps/details?id=com.deafcantalk.hub', '_blank')}
                         className="px-6 py-3 rounded-lg font-semibold transition btn-animated hover-lift delay-800 animate-fade-in-up text-sm sm:text-base w-full sm:w-auto"
                         style={{ border: '2px solid #0D5364', color: '#0D5364', backgroundColor: 'transparent' }}
                         onMouseEnter={(e) => {
@@ -290,12 +290,12 @@ const Home = () => {
                                 strokeWidth="2"
                                 strokeLinecap="round"
                                 strokeLinejoin="round"
-                                className="hover-scale"
+                                className="hover-scale icon-note"
                             >
                                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                                 <polyline points="14 2 14 8 20 8"></polyline>
-                                <line x1="16" y1="13" x2="8" y2="13"></line>
-                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                                <line x1="16" y1="13" x2="8" y2="13" className="writing-line"></line>
+                                <line x1="16" y1="17" x2="8" y2="17" className="writing-line"></line>
                                 <polyline points="10 9 9 9 8 9"></polyline>
                             </svg>
                         </div>
@@ -319,7 +319,7 @@ const Home = () => {
                                 strokeWidth="2"
                                 strokeLinecap="round"
                                 strokeLinejoin="round"
-                                className="hover-scale"
+                                className="hover-scale icon-library"
                             >
                                 <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
                                 <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
@@ -346,7 +346,7 @@ const Home = () => {
                                 strokeWidth="2"
                                 strokeLinecap="round"
                                 strokeLinejoin="round"
-                                className="hover-scale"
+                                className="hover-scale icon-mic"
                             >
                                 <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
                                 <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
@@ -374,7 +374,7 @@ const Home = () => {
                                 strokeWidth="2"
                                 strokeLinecap="round"
                                 strokeLinejoin="round"
-                                className="hover-scale"
+                                className="hover-scale icon-heart"
                             >
                                 <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
                             </svg>
@@ -399,7 +399,7 @@ const Home = () => {
                                 strokeWidth="2"
                                 strokeLinecap="round"
                                 strokeLinejoin="round"
-                                className="hover-scale"
+                                className="hover-scale animate-bounce"
                             >
                                 <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
                                 <circle cx="9" cy="7" r="4"></circle>
@@ -450,8 +450,7 @@ const Home = () => {
                                 loop
                                 muted
                                 playsInline
-                                className="w-full max-h-[70vh] object-contain mx-auto"
-                                style={{ maxHeight: '70vh' }}
+                                className="w-full object-contain mx-auto max-h-[30vh] sm:max-h-[40vh] md:max-h-[55vh] lg:max-h-[70vh]"
                             />
                         </div>
                     </div>
@@ -487,8 +486,7 @@ const Home = () => {
                                 loop
                                 muted
                                 playsInline
-                                className="w-full max-h-[70vh] object-contain mx-auto"
-                                style={{ maxHeight: '70vh' }}
+                                className="w-full object-contain mx-auto max-h-[30vh] sm:max-h-[40vh] md:max-h-[55vh] lg:max-h-[70vh]"
                             />
                         </div>
                     </div>
