@@ -4,9 +4,11 @@ import Footer from '../components/Footer';
 import mastercardLogo from '../assets/mastercard-foundation-vector-logo.png';
 import unicefLogo from '../assets/UNICEF-logo.jpg';
 import mestLogo from '../assets/MEST Logo 1.jpg';
-import heroVideo from '../assets/herovideo.mp4';
-import noteTakingVideo from '../assets/notetaking.mp4';
-import V2 from '../assets/learnNew.mp4';
+import heroVideo from '../assets/inclusive_video.mp4';
+// import noteTakingImage from '../assets/notebook_pen.jpg';
+import V1 from '../assets/hand_writing.mp4';
+import V2 from '../assets/access_vid.mp4';
+import V3 from '../assets/notetaking.mp4';
 
 const Home = () => {
     const observerRef = useRef(null);
@@ -443,9 +445,16 @@ const Home = () => {
                                 </li>
                             </ul>
                         </div>
+                        {/* <div className="flex-1">
+                            <img
+                                src={noteTakingImage}
+                                alt="AI-powered note taking interface"
+                                className="w-full object-contain mx-auto max-h-[30vh] sm:max-h-[40vh] md:max-h-[55vh] lg:max-h-[70vh]"
+                            />
+                        </div> */}
                         <div className="flex-1">
                             <video
-                                src={noteTakingVideo}
+                                src={V1}
                                 autoPlay
                                 loop
                                 muted
@@ -482,6 +491,44 @@ const Home = () => {
                         <div className="flex-1">
                             <video
                                 src={V2}
+                                autoPlay
+                                loop
+                                muted
+                                playsInline
+                                className="w-full object-contain mx-auto max-h-[30vh] sm:max-h-[40vh] md:max-h-[55vh] lg:max-h-[70vh]"
+                            />
+                        </div>
+                    </div>
+
+                    {/* Connect to the Interpreter */}
+                    <div className="flex flex-col lg:flex-row items-center gap-12 mb-32 scroll-reveal">
+                        <div className="flex-1 space-y-6">
+                            <h2 className="text-5xl font-bold text-black leading-tight">
+                                Connect to a live interpreter when it matters most
+                            </h2>
+                            <p className="text-xl text-gray-600 leading-relaxed">
+                                Instantly connect with qualified sign language interpreters for classes, meetings,
+                                interviews, and everyday conversations. Get the real-time support you need to
+                                communicate clearly and confidently in any environment.
+                            </p>
+                            <ul className="space-y-4 text-lg text-gray-700">
+                                <li className="flex items-start gap-3">
+                                    <span className="text-2xl" style={{ color: '#0D5364' }}>✓</span>
+                                    <span>On-demand access to professional interpreters</span>
+                                </li>
+                                <li className="flex items-start gap-3">
+                                    <span className="text-2xl" style={{ color: '#0D5364' }}>✓</span>
+                                    <span>Seamless support for online and in-person sessions</span>
+                                </li>
+                                <li className="flex items-start gap-3">
+                                    <span className="text-2xl" style={{ color: '#0D5364' }}>✓</span>
+                                    <span>Tailored for education, work, healthcare, and more</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div className="flex-1">
+                            <video
+                                src={V3}
                                 autoPlay
                                 loop
                                 muted

@@ -76,22 +76,22 @@ const Footer = () => {
           <div className="flex flex-col gap-4 animate-fade-in delay-100">
             <h4 className="text-lg sm:text-xl font-bold text-white mb-2">Quick Links</h4>
             <Link to="/" onClick={scrollToTop} className="text-gray-200 hover:text-white hover:translate-x-2 transition-all duration-300 no-underline text-sm sm:text-base">
-              → Home
+               Home
             </Link>
             <Link to="/about" onClick={scrollToTop} className="text-gray-200 hover:text-white hover:translate-x-2 transition-all duration-300 no-underline text-sm sm:text-base">
-              → About Us
+               About Us
             </Link>
             <Link to="/education" onClick={scrollToTop} className="text-gray-200 hover:text-white hover:translate-x-2 transition-all duration-300 no-underline text-sm sm:text-base">
-              → Education
+               Education
             </Link>
             <Link to="/blog" onClick={scrollToTop} className="text-gray-200 hover:text-white hover:translate-x-2 transition-all duration-300 no-underline text-sm sm:text-base">
-              → Blog
+               Blog
             </Link>
             <Link to="/gallery" onClick={scrollToTop} className="text-gray-200 hover:text-white hover:translate-x-2 transition-all duration-300 no-underline text-sm sm:text-base">
-              → Gallery
+               Gallery
             </Link>
             <Link to="/contact" onClick={scrollToTop} className="text-gray-200 hover:text-white hover:translate-x-2 transition-all duration-300 no-underline text-sm sm:text-base">
-              → Contact
+               Contact
             </Link>
           </div>
 

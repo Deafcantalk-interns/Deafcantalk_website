@@ -1,7 +1,7 @@
 import React from 'react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
-import celImage from '../assets/cvs.jpg';
+import celImage from '../assets/story.jpg';
 import ikeImage from '../assets/ike.jpg';
 import bejalImage from '../assets/bejal.jpg';
 import victorImage from '../assets/victor.jpg';
@@ -135,7 +135,7 @@ const About = () => {
             <h3 className="text-lg sm:text-xl font-bold text-[#003366] mb-2">Bejal Joshi</h3>
             <p className="text-sm sm:text-md text-[#0066cc] mb-3">COO & Cofounder</p>
             <p className="text-sm text-gray-700">
-              Expert in AI and machine learning, specializing in sign language recognition systems.
+              Tech Enthusiast with strong strategist with 10 years operational expertise.
             </p>
           </div>
 
@@ -145,7 +145,8 @@ const About = () => {
             <h3 className="text-lg sm:text-xl font-bold text-[#003366] mb-2">Victor Wealth-Adankai</h3>
             <p className="text-sm sm:text-md text-[#0066cc] mb-3">CTO & Cofounder</p>
             <p className="text-sm text-gray-700">
-              Certified GSL interpreter and educator dedicated to creating accessible learning materials.
+               An AI Machine Learning expert with 10 years experience.
+
             </p>
           </div>
         </div>

@@ -1,9 +1,6 @@
 import React from 'react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
-import aslIntroImage from '../assets/asl.png';
-import everydayConvoImage from '../assets/talking.png';
-import advancedTechImage from '../assets/adv.png';
 
 const Education = () => {
     return (
@@ -16,120 +13,39 @@ const Education = () => {
             </div>
 
             <div className="section">
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#003366] mb-6">Welcome to Our Learning Center</h2>
-                <p className="text-base sm:text-lg text-gray-700 leading-relaxed">
-                    Whether you are new to sign language or looking to enhance your skills, our comprehensive educational resources are designed to help you communicate effectively with the deaf and hard-of-hearing community. Explore video tutorials, downloadable guides, and interactive learning tools.
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#003366] mb-6">Welcome to our library</h2>
+                <p className="text-base sm:text-lg text-gray-700 leading-relaxed mb-4">
+                    Discover a growing collection of sign language lessons, practice materials, and deaf culture
+                    resources. Our digital library is designed to support beginners, students, teachers, and families
+                    who want to learn and communicate more confidently.
                 </p>
-            </div>
-
-            <div className="section bg-gray-50">
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#003366] mb-6">Video Tutorials</h2>
-                <p className="text-sm sm:text-base text-gray-700 mb-6">
-                    Watch our step-by-step video tutorials to learn essential sign language phrases and communication techniques.
+                <p className="text-base sm:text-lg text-gray-700 leading-relaxed mb-4">
+                    Browse step-by-step video tutorials, downloadable worksheets, and classroom-friendly activities
+                    that you can use anytime, anywhere.
                 </p>
-                <div className="w-full grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
-                    <div className="card w-full">
-                        <img src={aslIntroImage} alt="GSL Introduction" className="rounded-lg w-full h-auto object-cover mb-4" />
-                        <h3 className="text-lg sm:text-xl font-semibold text-[#0066cc] mb-2">Introduction to GSL</h3>
-                        <p className="text-gray-700 text-sm sm:text-base mb-3">
-                            Learn the basics of Ghanaian Sign Language, including the alphabet and common greetings.
-                        </p>
-                        <button onClick={() => alert('Opening tutorial...')} className="btn-secondary">
-                            Watch Tutorial
-                        </button>
-                    </div>
-
-                    <div className="card w-full">
-                        <img src={everydayConvoImage} alt="Everyday Conversations" className="rounded-lg w-full h-auto object-cover mb-4" />
-                        <h3 className="text-lg sm:text-xl font-semibold text-[#0066cc] mb-2">Everyday Conversations</h3>
-                        <p className="text-gray-700 text-sm sm:text-base mb-3">
-                            Master common phrases used in daily conversations, from introductions to asking questions.
-                        </p>
-                        <button onClick={() => alert('Opening tutorial...')} className="btn-secondary">
-                            Watch Tutorial
-                        </button>
-                    </div>
-
-                    <div className="card w-full">
-                        <img src={advancedTechImage} alt="Advanced Techniques" className="rounded-lg w-full h-auto object-cover mb-4" />
-                        <h3 className="text-lg sm:text-xl font-semibold text-[#0066cc] mb-2">Advanced Techniques</h3>
-                        <p className="text-gray-700 text-sm sm:text-base mb-3">
-                            Explore advanced signing techniques and learn how to express complex ideas and emotions.
-                        </p>
-                        <button onClick={() => alert('Opening tutorial...')} className="btn-secondary">
-                            Watch Tutorial
-                        </button>
-                    </div>
-                </div>
+                <ul className="list-disc list-inside text-base sm:text-lg text-gray-700 space-y-1">
+                    <li>Beginner to advanced sign language lessons</li>
+                    <li>Resources for teachers, parents, and interpreters</li>
+                    <li>Content that supports inclusive classrooms and workplaces</li>
+                </ul>
             </div>
 
             <div className="section">
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#003366] mb-6">Downloadable Resources</h2>
-                <p className="text-sm sm:text-base text-gray-700 mb-6">
-                    Access our library of PDF guides, worksheets, and visual learning aids to support your learning journey.
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#003366] mb-6">Welcome to our sign language center</h2>
+                <p className="text-base sm:text-lg text-gray-700 leading-relaxed mb-4">
+                    Our sign language center is a safe and welcoming space where deaf, hard of hearing, and hearing
+                    learners come together. Whether you are just starting or looking to improve your fluency, you will
+                    find programs that match your goals.
                 </p>
-                <div className="w-full grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
-                    <div className="card w-full">
-                        <h3 className="text-xl font-semibold text-[#0066cc] mb-2">GSL Alphabet Guide</h3>
-                        <p className="text-gray-700 text-sm sm:text-base mb-3">
-                            A comprehensive PDF guide to the Ghanaian Sign Language alphabet with illustrations.
-                        </p>
-                        <button onClick={() => alert('Downloading...')} className="btn-primary">
-                            Download PDF
-                        </button>
-                    </div>
-
-                    <div className="card w-full">
-                        <h3 className="text-xl font-semibold text-[#0066cc] mb-2">Common Phrases Workbook</h3>
-                        <p className="text-gray-700 text-sm sm:text-base mb-3">
-                            Practice common sign language phrases with our interactive workbook and exercises.
-                        </p>
-                        <button onClick={() => alert('Downloading...')} className="btn-primary">
-                            Download PDF
-                        </button>
-                    </div>
-
-                    <div className="card w-full">
-                        <h3 className="text-xl font-semibold text-[#0066cc] mb-2">Communication Etiquette Guide</h3>
-                        <p className="text-gray-700 text-sm sm:text-base mb-3">
-                            Learn best practices for communicating respectfully with deaf and hard-of-hearing individuals.
-                        </p>
-                        <button onClick={() => alert('Downloading...')} className="btn-primary">
-                            Download PDF
-                        </button>
-                    </div>
-                </div>
-            </div>
-
-            <div className="section bg-gray-50">
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#003366] mb-6 text-center">Learn Common Sign Language Phrases</h2>
-                <p className="text-sm sm:text-base text-gray-700 text-center mb-6">Click on each phrase to see the sign language demonstration.</p>
-                <div className="w-full flex gap-3 sm:gap-4 flex-wrap justify-center">
-                    <button onClick={() => alert('Showing sign for "Hello"')} className="btn-secondary min-w-[110px] sm:min-w-[130px] md:min-w-[150px]">
-                        Hello
-                    </button>
-                    <button onClick={() => alert('Showing sign for "Thank You"')} className="btn-secondary min-w-[110px] sm:min-w-[130px] md:min-w-[150px]">
-                        Thank You
-                    </button>
-                    <button onClick={() => alert('Showing sign for "Please"')} className="btn-secondary min-w-[110px] sm:min-w-[130px] md:min-w-[150px]">
-                        Please
-                    </button>
-                    <button onClick={() => alert('Showing sign for "Sorry"')} className="btn-secondary min-w-[110px] sm:min-w-[130px] md:min-w-[150px]">
-                        Sorry
-                    </button>
-                    <button onClick={() => alert('Showing sign for "Help"')} className="btn-secondary min-w-[110px] sm:min-w-[130px] md:min-w-[150px]">
-                        Help
-                    </button>
-                    <button onClick={() => alert('Showing sign for "Yes"')} className="btn-secondary min-w-[110px] sm:min-w-[130px] md:min-w-[150px]">
-                        Yes
-                    </button>
-                    <button onClick={() => alert('Showing sign for "No"')} className="btn-secondary min-w-[110px] sm:min-w-[130px] md:min-w-[150px]">
-                        No
-                    </button>
-                    <button onClick={() => alert('Showing sign for "Goodbye"')} className="btn-secondary min-w-[110px] sm:min-w-[130px] md:min-w-[150px]">
-                        Goodbye
-                    </button>
-                </div>
+                <p className="text-base sm:text-lg text-gray-700 leading-relaxed mb-4">
+                    Learn at your own pace with practical, real-life scenarios that help you communicate clearly at
+                    school, work, and in your community.
+                </p>
+                <ul className="list-disc list-inside text-base sm:text-lg text-gray-700 space-y-1">
+                    <li>Beginner, intermediate, and advanced learning paths</li>
+                    <li>Support for educators, interpreters, and inclusive institutions</li>
+                    <li>Guidance on deaf culture, etiquette, and respectful communication</li>
+                </ul>
             </div>
 
             <div className="section">
