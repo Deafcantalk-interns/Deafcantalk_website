@@ -7,9 +7,8 @@ const Navbar = () => {
 
   return (
     <header
-      className="text-white shadow-lg animate-slide-down mx-2 md:mx-4 mt-2 rounded-full fixed top-0 left-0 right-0 z-50 py-4 px-5 md:px-6 lg:px-8"
+      className="text-white shadow-lg animate-slide-down fixed top-0 left-0 right-0 z-50 py-4 px-5 md:px-6 lg:px-8 rounded-none md:rounded-full mx-0 md:mx-4"
       style={{
-        padding: '0.5rem 1rem md:0.5rem 1.5rem',
         background: 'rgba(255, 255, 255, 0.1)',
         backdropFilter: 'blur(40px) saturate(180%)',
         WebkitBackdropFilter: 'blur(40px) saturate(180%)',
@@ -103,7 +102,7 @@ const Navbar = () => {
 
       {/* Mobile Menu - Dropdown */}
       {isMenuOpen && (
-        <nav className="md:hidden mt-4 pb-4 flex flex-col gap-3">
+        <nav className="md:hidden mt-4 pb-4 flex flex-col gap-3 w-full px-2 bg-white/10 border border-white/30 rounded-md backdrop-blur">
           <Link
             to="/"
             onClick={() => setIsMenuOpen(false)}

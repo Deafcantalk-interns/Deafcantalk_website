@@ -7,6 +7,7 @@ import Contact from './pages/Contact';
 import Education from './pages/Education';
 import Gallery from './pages/Gallery';
 import AnimationShowcase from './pages/AnimationShowcase';
+import NotFound from './pages/NotFound';
 import './App.css';
 import './animations.css';
 
@@ -22,6 +23,7 @@ function App() {
                     <Route path="/education" element={<Education />} />
                     <Route path="/gallery" element={<Gallery />} />
                     <Route path="/animations" element={<AnimationShowcase />} />
+                    <Route path="*" element={<NotFound />} />
                 </Routes>
             </div>
         </Router>
