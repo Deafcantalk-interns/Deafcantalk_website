@@ -104,7 +104,7 @@ const About = () => {
             <h3 className="text-xl font-bold text-[#003366] mb-2">Bejal Joshi</h3>
             <p className="text-md text-[#0066cc] mb-3">COO & Cofounder</p>
             <p className="text-sm text-gray-700">
-              Expert in AI and machine learning, specializing in sign language recognition systems.
+              Tech enthusiast with a strong strategic thinking with 10 years operational expertise.
             </p>
           </div>
 
@@ -114,7 +114,7 @@ const About = () => {
             <h3 className="text-xl font-bold text-[#003366] mb-2">Victor Wealth-Adankai</h3>
             <p className="text-md text-[#0066cc] mb-3">CTO & Cofounder</p>
             <p className="text-sm text-gray-700">
-              Certified GSL interpreter and educator dedicated to creating accessible learning materials.
+              AI and machine learning expert with 10+ years of experience in technology.
             </p>
           </div>
         </div>

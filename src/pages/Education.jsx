@@ -18,9 +18,31 @@ const Education = () => {
 
             {/* Introduction */}
             <div className="section">
-                <h2 className="text-4xl font-bold text-[#003366] mb-6">Welcome to Our Learning Center</h2>
-                <p className="text-lg text-gray-700 leading-relaxed">
-                    Whether you are new to sign language or looking to enhance your skills, our comprehensive educational resources are designed to help you communicate effectively with the deaf and hard-of-hearing community. Explore video tutorials, downloadable guides, and interactive learning tools.
+                <div className="w-full flex items-center gap-8 flex-wrap-reverse">
+                    <div className="flex-1 flex flex-col gap-4">
+                        <h2 className="text-4xl font-bold text-[#003366]">Welcome To Our Library</h2>
+                        <p className="text-lg text-gray-700 leading-relaxed">
+                            Access learning resources in sign language.
+                        </p>
+                        <button onClick={() => alert('Redirecting to app store...')} className="btn-primary mt-4 w-fit">
+                            Download The App
+                        </button>
+                    </div>
+                    <div className="flex-1 flex justify-center">
+                        <img
+                            src={aslIntroImage}
+                            alt="Welcome to the library"
+                            className="rounded-lg shadow-lg w-full max-w-md"
+                        />
+                    </div>
+                </div>
+            </div>
+
+            {/* Sign Language Center section */}
+            <div className="section">
+                <h2 className="text-4xl font-bold text-[#003366] mb-6">Our Sign Language Center</h2>
+                <p className="text-lg text-gray-700 leading-relaxed max-w-4xl">
+                    Welcome to our sign language center, a dedicated space for learning and community. We provide a supportive environment with all the resources you need to master sign language.
                 </p>
             </div>
 

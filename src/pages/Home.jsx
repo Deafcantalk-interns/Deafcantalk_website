@@ -106,12 +106,12 @@ const Home = () => {
                         className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold cursor-pointer text-switch-animation"
                         onClick={handleBounce}
                         style={{
-                        display: "inline-block",
-                        textAlign: "center",
-                        color: "#1E88A8",
-                        // Fixed width ensures layout doesn’t jump
-                        minWidth: "5ch",
-                        transition: "width 5s ease-in-out",
+                            display: "inline-block",
+                            textAlign: "center",
+                            color: "#1E88A8",
+                            // Fixed width ensures layout doesn’t jump
+                            minWidth: "5ch",
+                            transition: "width 5s ease-in-out",
                         }}
                     >
                         {currentText}
@@ -120,7 +120,7 @@ const Home = () => {
                     <span className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-black">
                         Learners
                     </span>
-                    </div>
+                </div>
 
                 {/* Subtext */}
                 <p className="text-lg sm:text-xl md:text-2xl text-black font-medium max-w-[90%] md:max-w-[700px] text-center animate-fade-in-up delay-600 px-4">
@@ -444,15 +444,10 @@ const Home = () => {
                             </ul>
                         </div>
                         <div className="flex-1">
-                            <video
-                                src={noteTakingVideo}
-                                autoPlay
-                                loop
-                                muted
-                                playsInline
-                                className="w-full max-h-[70vh] object-contain mx-auto"
-                                style={{ maxHeight: '70vh' }}
-                            />
+                            {/* Placeholder for an image or video for Note Taking */}
+                            <div className="w-full max-h-[70vh] bg-gray-200 rounded-lg flex items-center justify-center text-gray-500 text-lg" style={{ height: '400px' }}>
+                                [Note Taking Image/Video Placeholder]
+                            </div>
                         </div>
                     </div>
 
@@ -493,58 +488,47 @@ const Home = () => {
                         </div>
                     </div>
 
-                    {/* Feature 4 & 5 Combined - DeafCare & Book Interpreter */}
-                    <div className="grid md:grid-cols-2 gap-12 scroll-reveal">
-                        {/* DeafCare */}
-                        <div className="bg-gradient-to-br from-blue-50 to-cyan-50 rounded-3xl p-8 shadow-xl hover-lift">
-                            <div className="mb-6">
-                                <svg
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="48"
-                                    height="48"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="#0D5364"
-                                    strokeWidth="2"
-                                >
-                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
-                                </svg>
-                            </div>
-                            <h3 className="text-3xl font-bold text-black mb-4">DeafCare Support</h3>
-                            <p className="text-lg text-gray-700 mb-6">
-                                Connect with a supportive community and access mental health resources, peer support groups, and professional counseling services tailored for the deaf community.
-                            </p>
-                            <button className="px-6 py-3 rounded-lg font-semibold text-white transition hover-lift" style={{ backgroundColor: '#0D5364' }}>
-                                Learn More
-                            </button>
-                        </div>
-
-                        {/* Book Interpreter */}
-                        <div className="bg-gradient-to-br from-blue-50 to-cyan-50 rounded-3xl p-8 shadow-xl hover-lift">
-                            <div className="mb-6">
-                                <svg
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="48"
-                                    height="48"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="#0D5364"
-                                    strokeWidth="2"
-                                >
-                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                                    <circle cx="9" cy="7" r="4"></circle>
-                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-                                </svg>
-                            </div>
-                            <h3 className="text-3xl font-bold text-black mb-4">Book an Interpreter</h3>
-                            <p className="text-lg text-gray-700 mb-6">
+                    {/* Feature 3 - Book an Interpreter (Expanded) */}
+                    <div className="flex flex-col lg:flex-row items-center gap-12 mb-32 scroll-reveal">
+                        <div className="flex-1 space-y-6">
+                            <h2 className="text-5xl font-bold text-black leading-tight">
+                                Book an Interpreter
+                            </h2>
+                            <p className="text-xl text-gray-600 leading-relaxed">
                                 Schedule professional sign language interpreters for medical appointments, legal matters, educational settings, or any important event. Available 24/7 with qualified professionals.
                             </p>
                             <button className="px-6 py-3 rounded-lg font-semibold text-white transition hover-lift" style={{ backgroundColor: '#0D5364' }}>
                                 Book Now
                             </button>
                         </div>
+                        <div className="flex-1">
+                            {/* Placeholder for an image or video for "Book an Interpreter" */}
+                            <video
+                                src={noteTakingVideo}
+                                autoPlay
+                                loop
+                                muted
+                                playsInline
+                                className="w-full max-h-[70vh] object-contain mx-auto"
+                                style={{ maxHeight: '70vh' }}
+                            />
+                        </div>
+                    </div>
+
+                    {/* Feature 4 - DeafCare (Now a single card) */}
+                    <div className="bg-gradient-to-br from-blue-50 to-cyan-50 rounded-3xl p-8 shadow-xl hover-lift scroll-reveal">
+                        <div className="mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#0D5364" strokeWidth="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </div>
+                        <h3 className="text-3xl font-bold text-black mb-4">DeafCare Support</h3>
+                        <p className="text-lg text-gray-700 mb-6">
+                            Connect with a supportive community and access mental health resources, peer support groups, and professional counseling services tailored for the deaf community.
+                        </p>
+                        <button className="px-6 py-3 rounded-lg font-semibold text-white transition hover-lift" style={{ backgroundColor: '#0D5364' }}>
+                            Learn More
+                        </button>
                     </div>
                 </div>
             </div>
